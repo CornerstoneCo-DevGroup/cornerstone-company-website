@@ -18,3 +18,20 @@ a:focus-visible,summary:focus-visible{outline:3px solid #bf9e63;outline-offset:4
 @media(max-width:760px){.shell{width:min(100% - 38px,540px)}.section{padding-block:75px}.header-content{min-height:79px}.identity-mark{width:36px;height:36px}.mark-inner{font-size:23px}.identity-copy strong{font-size:12px;letter-spacing:1.2px}.identity-copy small{font-size:7px;letter-spacing:2.3px}.desktop-nav{display:none}.mobile-nav{display:block;position:relative}.mobile-nav summary{cursor:pointer;list-style:none;color:#f3f1e6;font-size:12px;font-weight:700}.mobile-nav summary::-webkit-details-marker{display:none}.mobile-nav summary span{padding-left:8px}.mobile-nav nav{position:absolute;right:0;top:35px;width:190px;background:#1c4037;border:1px solid #739183;padding:8px 12px;box-shadow:0 12px 40px #071d1b70}.mobile-nav nav a{display:block;text-decoration:none;font-size:14px;padding:10px;border-bottom:1px solid #ffffff20}.hero-content{grid-template-columns:1fr;min-height:auto}.hero-copy{padding:80px 0 0}.hero-copy>p{font-size:15px}.hero-art{height:290px;transform:scale(.56);margin:-30px 0 -27px}.hero-bottom{padding:18px 0}.hero-bottom>span:first-child{display:none}.hero-bottom{justify-content:flex-end}h1{letter-spacing:-2.9px;font-size:clamp(52px,12vw,78px)}.section h2{font-size:clamp(41px,10vw,58px);letter-spacing:-1.8px}.intro-layout,.contact-layout{grid-template-columns:1fr;gap:15px}.intro-text{padding-top:5px}.intro-text .lead{font-size:18px}.company-rule{flex-direction:column;align-items:start}.section-heading{flex-direction:column;align-items:start;gap:25px}.principle-grid{grid-template-columns:1fr}.principle{min-height:230px;padding:25px}.principle-icon{margin:14px 0}.venture-card{grid-template-columns:1fr}.venture-art{min-height:330px}.venture-screen{transform:rotate(-5deg) scale(.80)}.venture-copy{padding:39px 28px}.venture-copy h3{font-size:60px}.contact-panel{padding:29px 23px}.footer-layout{align-items:start;flex-direction:column}.copyright{text-align:left}}
 @media(max-width:420px){.hero-actions{gap:18px}.text-link{font-size:11px}.hero-art{transform:scale(.48)}.hero-copy{padding-top:59px}.identity-copy small{letter-spacing:1.5px}.venture-copy h3{font-size:54px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:0s!important;animation-duration:0s!important}}
+/* Reuse the exact Cornerstone brand assets established in the company Base44 project. */
+.identity-mark-approved{width:52px;height:52px;transform:none;border:1px solid rgba(225,199,154,.36);border-radius:8px;background:rgba(241,233,212,.08);overflow:hidden;flex-shrink:0}
+.identity-mark-approved img{width:100%;height:100%;object-fit:contain;display:block}
+.approved-mark-panel{width:310px;height:370px;padding:12px;background:linear-gradient(145deg,#254c3d,#16382f);border:1px solid rgba(225,199,154,.50);transform:rotate(5deg);overflow:hidden}
+.approved-mark-panel:after{display:none}
+.approved-mark-panel img{display:block;object-fit:contain;width:100%;height:100%;transform:rotate(-5deg);filter:drop-shadow(0 12px 22px rgba(0,0,0,.18))}
+.corporate-brand-feature{background:#ece9df;padding:64px 0;text-align:center;border-block:1px solid #dbdacb}
+.corporate-brand-feature img{display:block;width:min(100%,1020px);max-height:530px;height:auto;object-fit:contain;margin:0 auto;border-radius:8px;box-shadow:0 18px 55px #142b2a20}
+.footer-logo-approved{display:flex;align-items:center;gap:12px}
+.footer-logo-approved img{width:52px;height:52px;object-fit:contain;flex-shrink:0}
+.footer-logo-approved small{margin-left:0;font-size:12px}
+@media(max-width:760px){
+  .identity-mark-approved{width:39px;height:39px}
+  .approved-mark-panel{width:290px;height:345px}
+  .corporate-brand-feature{padding:34px 0}
+  .corporate-brand-feature img{max-height:420px}
+}
