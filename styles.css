@@ -46,3 +46,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid #bf9e63;outline-offset:4
 /* Compact capabilities in the original company introduction (no new section). */
 .company-capabilities{display:flex;flex-wrap:wrap;gap:8px;margin-top:23px}
 .company-capabilities span{padding:5px 9px;border:1px solid #cbd7cc;color:#396552;font-size:10.5px;font-weight:650;letter-spacing:.01em;background:#ffffff64}
+
+/* Original hero composition retained; approved three-line company slogan. */
+.hero-slogan{font-size:clamp(42px,4.9vw,67px);line-height:1.19;letter-spacing:-2.8px;max-width:680px}
+@media(max-width:760px){.hero-slogan{font-size:clamp(35px,7.1vw,55px);letter-spacing:-1.4px;line-height:1.19}}
+@media(max-width:420px){.hero-slogan{font-size:clamp(33px,8vw,42px)}}
