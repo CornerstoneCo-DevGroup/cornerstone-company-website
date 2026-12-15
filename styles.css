@@ -40,3 +40,19 @@ a:focus-visible,summary:focus-visible{outline:3px solid #bf9e63;outline-offset:4
 .intro-brand-logo{width:min(100%,430px);margin-top:34px;padding:9px;background:#fff;border:1px solid #e3e0d5;box-shadow:0 14px 32px rgba(17,43,36,.10);border-radius:5px}
 .intro-brand-logo img{width:100%;height:auto;object-fit:contain;display:block}
 @media(max-width:760px){.intro-brand-logo{width:min(100%,420px);margin-top:26px}}
+
+
+/* Corporate capabilities — physical projects and software / AI services. */
+.capabilities{background:#eeeae0}
+.capabilities .section-heading h2{font-size:clamp(41px,4.6vw,66px);font-weight:540;letter-spacing:-2.4px;margin:28px 0 0}
+.capabilities .section-heading h2 em{color:#567263}
+.capability-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.capability{min-height:240px;padding:28px 23px;background:#fffdf7;border:1px solid #d5dcd2;display:flex;flex-direction:column;gap:15px}
+.capability-digital{border-color:#c2b18d;background:linear-gradient(150deg,#fef9ea,#f9f5e7)}
+.capability-num{font-size:10px;letter-spacing:1.7px;font-weight:800;color:#617a66}
+.capability-digital .capability-num{color:#9a793c}
+.capability h3{margin:4px 0 0;font-size:22px;font-weight:600;letter-spacing:-.5px}
+.capability p{margin:0;color:#64716a;font-size:13px;line-height:1.8}
+@media(max-width:1000px){.capability-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.capability-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.capability{min-height:220px}}
+@media(max-width:490px){.capability-grid{grid-template-columns:1fr}.capability{min-height:155px}}
